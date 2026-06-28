@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DesignCraft — Votre partenaire créatif</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        Design<span class="logo__accent">Craft</span>
+        <span class="logo__tagline">Votre partenaire créatif</span>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="#" class="nav__link nav__link--active">ACCUEIL</a>
+        <a href="#services" class="nav__link">SERVICES</a>
+        <a href="#portfolio" class="nav__link">PORTFOLIO</a>
+        <a href="#" class="nav__link nav__link--dropdown">BOUTIQUE
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#" class="nav__link">BLOG</a>
+        <a href="#contact" class="nav__link">CONTACT</a>
+      </nav>
+
+      <div class="header__icons">
+        <button class="icon-btn" aria-label="Rechercher">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.7"/><path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Compte">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+        <button class="icon-btn icon-btn--cart" aria-label="Panier">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.3" fill="currentColor"/><circle cx="17" cy="20" r="1.3" fill="currentColor"/></svg>
+          <span class="cart-badge">0</span>
+        </button>
+        <button class="burger" id="burgerBtn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="https://i.pinimg.com/736x/3a/66/c1/3a66c11f73d39bf8d60fd2ee6d89ab31.jpg" alt="Bureau créatif avec ordinateur affichant des idées de design">
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="container hero__content">
+      <h1 class="hero__title">Transformons vos idées<br>en créations exceptionnelles</h1>
+      <p class="hero__text">Nous concevons des identités visuelles, des sites web<br>et des solutions créatives pour faire grandir votre marque.</p>
+      <div class="hero__actions">
+        <a href="#services" class="btn btn--primary">DÉCOUVRIR NOS SERVICES</a>
+        <a href="#portfolio" class="btn btn--outline">VOIR NOTRE PORTFOLIO</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">NOS SERVICES</span>
+        <h2 class="section-title">Des solutions créatives pour votre succès</h2>
+      </div>
+
+      <div class="services__grid">
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M17 3l4 4-11 11H6v-4L17 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 6l4 4" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3 class="service-card__title">Design Graphique</h3>
+          <p class="service-card__text">Création de logos, affiches, identités visuelles et tous vos supports de communication.</p>
+          <a href="#" class="link-arrow">EN SAVOIR PLUS <span>→</span></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-card__title">Développement Web</h3>
+          <p class="service-card__text">Sites vitrines, e-commerce et applications web modernes, rapides et responsives.</p>
+          <a href="#" class="link-arrow">EN SAVOIR PLUS <span>→</span></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M3 10v4h4l6 5V5L7 10H3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M17 9a4 4 0 0 1 0 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-card__title">Marketing Digital</h3>
+          <p class="service-card__text">Gestion des réseaux sociaux, campagnes publicitaires et stratégies digitales efficaces.</p>
+          <a href="#" class="link-arrow">EN SAVOIR PLUS <span>→</span></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 7l1.5-3h5L16 7" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.2" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3 class="service-card__title">Branding</h3>
+          <p class="service-card__text">Création d'une image de marque forte et cohérente qui vous différencie.</p>
+          <a href="#" class="link-arrow">EN SAVOIR PLUS <span>→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">PORTFOLIO</span>
+        <h2 class="section-title">Nos réalisations</h2>
+      </div>
+
+      <div class="portfolio__filters">
+        <button class="filter-btn filter-btn--active" data-filter="tout">TOUT</button>
+        <button class="filter-btn" data-filter="identite">IDENTITÉ VISUELLE</button>
+        <button class="filter-btn" data-filter="web">WEB DESIGN</button>
+        <button class="filter-btn" data-filter="print">PRINT</button>
+        <button class="filter-btn" data-filter="photo">PHOTOGRAPHIE</button>
+      </div>
+
+      <div class="portfolio__grid">
+        <div class="portfolio-item" data-category="identite">
+          <img src="https://i.pinimg.com/1200x/7e/44/54/7e4454816eedaf4033838beb37a38b26.jpg" alt="Identité visuelle Nova">
+          <div class="portfolio-item__overlay"><span>Identité Visuelle</span><h4>Nova</h4></div>
+        </div>
+        <div class="portfolio-item" data-category="web">
+          <img src="https://i.pinimg.com/736x/ea/14/fc/ea14fc2b991887ef893f8a95e46f7e76.jpg" alt="Site web immobilier">
+          <div class="portfolio-item__overlay"><span>Web Design</span><h4>Build Your Dream Home</h4></div>
+        </div>
+        <div class="portfolio-item" data-category="print">
+          <img src="https://i.pinimg.com/1200x/33/a5/b5/33a5b527d88602f059931e06aa9c1efa.jpg" alt="Brochure company profile">
+          <div class="portfolio-item__overlay"><span>Print</span><h4>Company Profile 2024</h4></div>
+        </div>
+        <div class="portfolio-item" data-category="identite">
+          <img src="https://i.pinimg.com/736x/ab/71/88/ab7188943257428a933c0f6baecc4571.jpg" alt="Packaging Bloom Store">
+          <div class="portfolio-item__overlay"><span>Identité Visuelle</span><h4>Bloom Store</h4></div>
+        </div>
+        <div class="portfolio-item" data-category="web">
+          <img src="https://i.pinimg.com/736x/9e/b8/a3/9eb8a34766b121d8055568bc2d43c1f9.jpg" alt="Application mobile">
+          <div class="portfolio-item__overlay"><span>Web Design</span><h4>Application Mobile</h4></div>
+        </div>
+        <div class="portfolio-item" data-category="identite">
+          <img src="https://i.pinimg.com/736x/1d/cf/39/1dcf3929c76913f0a9a3d4281bfe6268.jpg" alt="Logo Oasis Coffee House">
+          <div class="portfolio-item__overlay"><span>Identité Visuelle</span><h4>Oasis Coffee House</h4></div>
+        </div>
+      </div>
+
+      <div class="portfolio__cta">
+        <a href="#" class="btn btn--primary">VOIR PLUS DE PROJETS</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TÉMOIGNAGES -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">TÉMOIGNAGES</span>
+        <h2 class="section-title">Ils nous font confiance</h2>
+      </div>
+
+      <div class="testimonials__track" id="testimonialsTrack">
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-card__text">DesignCraft a complètement transformé notre image de marque. Une équipe à l'écoute, professionnelle et très créative.</p>
+          <div class="testimonial-card__author">
+            <img src="https://i.pinimg.com/736x/72/d5/ca/72d5cadf3d36b11c713abe37f2db3289.jpg" alt="Fatou Ndiaye">
+            <div>
+              <strong>Fatou Ndiaye</strong>
+              <span>CEO, Bloom Store</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-card__text">Le site web livré dépasse nos attentes. Travail rapide, efficace et un résultat magnifique !</p>
+          <div class="testimonial-card__author">
+            <img src="https://i.pinimg.com/736x/78/a4/90/78a49037be202bfa335fef1cf9e3718f.jpg" alt="Mamadou Diop">
+            <div>
+              <strong>Mamadou Diop</strong>
+              <span>Fondateur, BuildHouse</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-card__text">Excellente expérience ! Une équipe passionnée qui comprend vraiment les besoins de ses clients.</p>
+          <div class="testimonial-card__author">
+            <img src="https://i.pinimg.com/736x/9b/40/39/9b4039dc7b58fd06bed8669bfba1dad4.jpg" alt="Aissatou Fall">
+            <div>
+              <strong>Aissatou Fall</strong>
+              <span>Marketing Manager, Nova Group</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="testimonials__dots" id="testimonialsDots"></div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-banner__inner">
+      <div class="cta-banner__left">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" class="cta-banner__icon"><path d="M22 2L11 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <h3>Prêt à donner vie à votre projet ?</h3>
+          <p>Discutons de vos idées et transformons-les en réalité.</p>
+        </div>
+      </div>
+      <a href="#contact" class="btn btn--primary">DEMANDER UN DEVIS GRATUIT</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__col footer__col--brand">
+        <a href="index.html" class="logo logo--footer">
+          Design<span class="logo__accent">Craft</span>
+          <span class="logo__tagline">Votre partenaire créatif</span>
+        </a>
+        <p>Nous aidons les marques et entreprises à se démarquer grâce à des solutions créatives et innovantes.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook" class="social-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M15 8.5h-2c-.6 0-1 .4-1 1V12h3l-.4 3H12v6h-3v-6H7v-3h2V9c0-1.9 1.6-3.5 3.5-3.5H15v3z" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 10.5v6M7.5 7.8v.1M11.5 16.5v-3.5c0-1.4 1-2.3 2.2-2.3 1.2 0 1.8 1 1.8 2.3v3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" aria-label="Behance" class="social-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 7h4.5c1.4 0 2.5 1 2.5 2.3 0 1-.6 1.7-1.4 2 1 .3 1.7 1.1 1.7 2.3 0 1.5-1.2 2.6-2.8 2.6H4V7z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M14.5 13.2c0-1.9 1.4-3.3 3.3-3.3 1.9 0 3.2 1.4 3.2 3.4v.4h-5.3c.1 1.1.9 1.7 1.9 1.7.7 0 1.2-.3 1.5-.8h1.8c-.4 1.3-1.6 2.1-3.3 2.1-2 0-3.4-1.4-3.4-3.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15 8h3.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h5>LIENS RAPIDES</h5>
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#">Boutique</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h5>NOS SERVICES</h5>
+        <ul>
+          <li><a href="#">Design Graphique</a></li>
+          <li><a href="#">Développement Web</a></li>
+          <li><a href="#">Marketing Digital</a></li>
+          <li><a href="#">Branding</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h5>CONTACT</h5>
+        <ul class="footer__contact">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 4h3l2 5-2 1.5a11 11 0 0 0 5.5 5.5L15 14l5 2v3a2 2 0 0 1-2 2C9.5 21 3 14.5 3 6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            <span>+221 78 482 87 10</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M3 6l9 7 9-7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>contact@designcraft.com</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.4-7-11.5A7 7 0 0 1 19 9.5C19 14.6 12 21 12 21z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.4"/></svg>
+            <span>UGB, Saint-Louis<br>Sénégal</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Lun – Ven : 8h – 18h</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2025 DesignCraft. Tous droits réservés.</p>
+        <div class="footer__legal">
+          <a href="#">Mentions légales</a>
+          <span>|</span>
+          <a href="#">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
